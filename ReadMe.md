@@ -19,3 +19,4 @@ anterior do repositório
 - git show CODIGOCOMMIT&#8594; apresenta as alterações efetuadas no commit do código fornecido 
 
 - git show &#8594; apresenta as alterações efetuadas no último commit 
+    gi
